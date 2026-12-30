@@ -1,49 +1,56 @@
-
 {
   "version": "1.0.0",
-  "releaseTag": "v1.0.0",
-  "mods": [
+  "releases": [
     {
-      "type": "PAK",
-      "fileName": "FoodCommandADMIN-byKZ.pak",
-      "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/FoodCommandADMIN-byKZ.pak"
+      "releaseTag": "v1.0.0",
+      "mods": [
+        {
+          "type": "PAK",
+          "fileName": "FoodCommandADMIN-byKZ.pak",
+          "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/FoodCommandADMIN-byKZ.pak"
+        },
+        {
+          "type": "PAK",
+          "fileName": "HELI01_1_P.pak",
+          "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/HELI01_1_P.pak"
+        },
+        {
+          "type": "PAK",
+          "fileName": "HELI01_P.pak",
+          "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/HELI01_P.pak"
+        },
+        {
+          "type": "PAK",
+          "fileName": "SCUM_MapWidget_P.pak",
+          "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/SCUM_MapWidget_P.pak"
+        },
+        {
+          "type": "PAK",
+          "fileName": "YaniFlightLittleBird_999_P.pak",
+          "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/YaniFlightLittleBird_999_P.pak"
+        },
+        {
+          "type": "PAK",
+          "fileName": "YaniFlightProfile_999_P.pak",
+          "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/YaniFlightProfile_999_P.pak"
+        },
+        {
+          "type": "PAK",
+          "fileName": "YaniFlightSettings_999_P.pak",
+          "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/YaniFlightSettings_999_P.pak"
+        }
+      ]
     },
     {
-      "type": "PAK",
-      "fileName": "HELI01_1_P.pak",
-      "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/HELI01_1_P.pak"
-    },
-    {
-      "type": "PAK",
-      "fileName": "HELI01_P.pak",
-      "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/HELI01_P.pak"
-    },
-    {
-      "type": "PAK",
-      "fileName": "SCUM_MapWidget_P.pak",
-      "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/SCUM_MapWidget_P.pak"
-    },
-    {
-      "type": "PAK",
-      "fileName": "YaniFlightLittleBird_999_P.pak",
-      "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/YaniFlightLittleBird_999_P.pak"
-    },
-    {
-      "type": "PAK",
-      "fileName": "YaniFlightProfile_999_P.pak",
-      "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/YaniFlightProfile_999_P.pak"
-    },
-    {
-      "type": "PAK",
-      "fileName": "YaniFlightSettings_999_P.pak",
-      "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0/YaniFlightSettings_999_P.pak"
-    },
-    {
-      "type": "FOLDER",
-      "fileName": "YaniSkies.zip",
-      "folderName": "YaniSkies",
       "releaseTag": "v1.0.0-B",
-      "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0-B/YaniSkies.zip"
+      "mods": [
+        {
+          "type": "FOLDER",
+          "fileName": "YaniSkies.zip",
+          "folderName": "YaniSkies",
+          "downloadUrl": "https://github.com/scum0891/0891-scum-mods/releases/download/v1.0.0-B/YaniSkies.zip"
+        }
+      ]
     }
   ]
 }
